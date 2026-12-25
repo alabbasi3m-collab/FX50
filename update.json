@@ -1,6 +1,6 @@
 {
-  "version": "v7.9.6",
-  "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.6/COPG-v7.9.6.zip",
-  "versionCode": "796",
-  "changelog": "https://raw.githubusercontent.com/AlirezaParsi/COPG/JSON/changelog.md"
+  "version": "7.9.7",
+  "versionCode": 797,
+  "zipUrl": "https://github.com/alabbasi3m-collab/FX50/releases/latest/download/FX50.zip",
+  "changelog": "https://raw.githubusercontent.com/alabbasi3m-collab/FX50/main/changelog.md"
 }
