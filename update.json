@@ -1,6 +1,6 @@
 {
-  "version": "7.9.7",
-  "versionCode": 797,
+  "version": "7.9.6",
+  "versionCode": 796,
   "zipUrl": "https://github.com/alabbasi3m-collab/FX50/releases/latest/download/FX50.zip",
-  "changelog": "https://raw.githubusercontent.com/alabbasi3m-collab/FX50/main/changelog.md"
+  "changelog": "https://raw.githubusercontent.com/alabbasi3m-collab/FX50/JSON/changelog.md"
 }
