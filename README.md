@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="fx50_banner.png" width="560" alt="FX50 Banner" />
+  <img src="https://raw.githubusercontent.com/alabbasi3m-collab/FX50/JSON/fx50_banner.png?v=2" width="560" alt="FX50 Banner" />
+  
 
   # 🚀 FX50 ⚡
 
